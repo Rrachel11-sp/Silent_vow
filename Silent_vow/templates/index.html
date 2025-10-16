@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Silent Vow</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #074F57;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        form {
+            background-color: #077187;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #E4C5AF;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        select, input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+        button {
+            background-color: #74A57F;
+            color: white;
+            font-weight: bold;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 15px;
+            width: 100%;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #9ECE9A;
+        }
+    </style>
+</head>
+<body>
+    <form method="POST">
+        <h1>Silent Vow</h1>
+        
+        <label for="tipo">Tipo de denuncia:</label>
+        <select name="tipo" required>
+            <option value="Bullying">Bullying</option>
+            <option value="Abuso físico">Abuso físico</option>
+            <option value="Violencia">Violencia</option>
+            <option value="Acoso">Acoso</option>
+            <option value="Otro">Otro</option>
+        </select>
+
+        <label for="nombre_denunciante">Tu nombre (opcional):</label>
+        <input type="text" name="nombre_denunciante" placeholder="Anónimo">
+
+        <label for="nombre_acusado">Persona denunciada:</label>
+        <input type="text" name="nombre_acusado" required>
+
+        <label for="descripcion">Describe la situación:</label>
+        <textarea name="descripcion" rows="5" required></textarea>
+
+        <button type="submit">Enviar denuncia</button>
+    </form>
+</body>
+</html>
